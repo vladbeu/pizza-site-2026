@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A little pizza, a lot of love. Explore the Pizza Club demo menu.">
   <title>Pizza Club | Good pizza, good company</title>
+  <script src="theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
@@ -22,7 +23,10 @@
         <a href="#story">Our story</a>
         <a href="#visit">Come by</a>
       </nav>
-      <a class="header-button" href="#menu">Find your slice <span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span aria-hidden="true">☾</span></button>
+        <a class="header-button" href="#menu">Find your slice <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
 
